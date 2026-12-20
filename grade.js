@@ -1,5 +1,5 @@
 // grade.js - grade for a score from 0 to 100
-const studentScore = 45;
+const studentScore = 100;
 let grade;
 
 if (studentScore >= 91 && studentScore <= 100) {
@@ -17,19 +17,19 @@ if (studentScore >= 91 && studentScore <= 100) {
 const hasPassed = (studentScore >= 51 ? "passed" : "not passed");
 switch (grade) {
     case 'A':
-        console.log(`Excellent! you recieved range of maximum points: ${grade} and ${hasPassed}`);
+        console.log(`Excellent! you received range of maximum points: ${grade} and ${hasPassed}`);
         break;
     case 'B':
-        console.log(`Good! you recieved: ${grade} and ${hasPassed}`);
+        console.log(`Good! you received: ${grade} and ${hasPassed}`);
         break;
     case 'C':
         console.log(`Low but its ok: ${grade} and ${hasPassed}`);
         break;
         case 'D':
-            console.log(`You recieved low points: ${grade} and ${hasPassed}`);
+            console.log(`You received low points: ${grade} and ${hasPassed}`);
             break;
 
             default:
-                console.log(`You recieved low points: ${grade} and ${hasPassed}`);
+                console.log(`You received low points: ${grade} and ${hasPassed}`);
 }
 
