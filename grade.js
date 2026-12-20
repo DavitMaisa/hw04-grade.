@@ -1,5 +1,5 @@
 // grade.js - grade for a score from 0 to 100
-const studentScore = 100;
+const studentScore = 5;
 let grade;
 
 if (studentScore >= 91 && studentScore <= 100) {
