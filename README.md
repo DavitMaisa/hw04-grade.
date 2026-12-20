@@ -9,4 +9,4 @@ You received low points: F and not passed
  71	             C	              Low but its ok: C and passed
  81	             B	              Good! you received: B and passed
  91	             A	              Excellent! you received range of maximum points: A and passed
- 100	            A	              Excellent! you received range of maximum points: A and passed
+ 100	           A	              Excellent! you received range of maximum points: A and passed
